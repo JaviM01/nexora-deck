@@ -27,7 +27,7 @@ A key deck for your PC. Press a shortcut, hit a key, and your app, website or te
 
 | | |
 |---|---|
-| **Closed** | Nothing. No service, no tray icon, no startup entry. Windows itself handles the shortcut |
+| **Closed** | About 2 MB of RAM and 0% CPU: a tiny windowless process that only waits for your shortcuts. You can turn it off in Settings and let Windows handle them |
 | **Open and idle** | 31 MB of RAM (14 MB of its own) and 0% CPU |
 | **While animating** | Up to about 3% of the processor, with the mouse constantly moving across the keys |
 | **Opening it** | About 0.06 seconds |
@@ -80,7 +80,7 @@ Un panel de teclas para tu PC. Pulsas un atajo, tocas una tecla y se abre tu pro
 
 | | |
 |---|---|
-| **Cerrado** | Nada. Ni servicios, ni icono junto al reloj, ni arranque con Windows. Del atajo se encarga el propio Windows |
+| **Cerrado** | Unos 2 MB de RAM y 0 % de CPU: un proceso diminuto y sin ventana que solo espera tus atajos. Se puede quitar en Ajustes y dejárselos a Windows |
 | **Abierto y quieto** | 31 MB de RAM (14 MB propios) y 0 % de CPU |
 | **Mientras se anima** | Hasta un 3 % del procesador, moviendo el ratón sin parar por las teclas |
 | **Al abrirlo** | Unos 0,06 segundos |
