@@ -28,8 +28,8 @@ A key deck for your PC. Press a shortcut, hit a key, and your app, website or te
 
 Windows only lets sounds into your mic through a virtual one, so you need [VB-CABLE](https://vb-audio.com/Cable/), free and made by VB-Audio. You install it once:
 
-1. Download it, extract the whole ZIP, run `VBCABLE_Setup_x64` as administrator, press **Install Driver** and restart.
-2. In Nexora Deck, go to **Settings > Play through your mic** and turn it on. Your voice keeps going through your usual mic.
+1. In Nexora Deck, go to **Settings > Play through your mic** and press **Install VB-CABLE**. It is downloaded from the official website and its signature is checked before opening it.
+2. Allow it when Windows asks, press **Install Driver** and restart your PC. It turns itself on when you're back, and your voice keeps going through your usual mic.
 3. On Discord, choose **Default** or **CABLE Output** as input device and turn off noise suppression and echo cancellation. Otherwise Discord removes the sounds.
 
 Without VB-CABLE, sounds play only for you. With it on, a small process waits in the background and only opens your mic while an app is using it. Your voice is never recorded or sent anywhere by Nexora Deck.
@@ -51,7 +51,7 @@ If you close the deck while it is downloading an update, it finishes in the back
 
 ### Games and anti-cheat
 
-Nexora Deck is designed to stay away from your games. It doesn't read or touch other programs' memory, inject anything, simulate key presses, record your keyboard, draw over games or ask for administrator rights. By default, the deck doesn't open over full-screen games.
+Nexora Deck is designed to stay away from your games. It doesn't read or touch other programs' memory, inject anything, simulate key presses, record your keyboard, draw over games or ask for administrator rights (only the VB-CABLE installer does, if you choose to install it). By default, the deck doesn't open over full-screen games.
 
 No app can guarantee how every anti-cheat will behave, but it doesn't use any of the techniques they look for.
 
@@ -61,7 +61,7 @@ You may see "Windows protected your PC", because the app does not have a paid ce
 
 ### What data it sends
 
-No accounts and no statistics. It goes online to check for a new version (GitHub) and, when you add a website, to download its icon.
+No accounts and no statistics. It goes online to check for a new version (GitHub) and, when you add a website, to download its icon. If you ask it to install VB-CABLE, it also downloads it from vb-audio.com.
 
 ### Uninstalling
 
@@ -93,8 +93,8 @@ Un panel de teclas para tu PC. Pulsas un atajo, tocas una tecla y se abre tu pro
 
 Windows solo deja meter sonidos en el micro a través de uno virtual, así que hace falta [VB-CABLE](https://vb-audio.com/Cable/), gratuito y de la empresa VB-Audio. Se instala una vez:
 
-1. Descárgalo, descomprime todo el ZIP, ejecuta `VBCABLE_Setup_x64` como administrador, pulsa **Install Driver** y reinicia.
-2. En Nexora Deck, entra en **Ajustes > Que se oigan por el micro** y actívalo. Tu voz sigue entrando por tu micro de siempre.
+1. En Nexora Deck, entra en **Ajustes > Que se oigan por el micro** y pulsa **Instalar VB-CABLE**. Se descarga de la web oficial y se comprueba su firma antes de abrirlo.
+2. Dale permiso cuando Windows lo pida, pulsa **Install Driver** y reinicia el PC. Al volver se activa solo, y tu voz sigue entrando por tu micro de siempre.
 3. En Discord, elige **Default** o **CABLE Output** como dispositivo de entrada y apaga la supresión de ruido y la cancelación de eco. Si no, Discord borra los sonidos.
 
 Sin VB-CABLE, los sonidos los oyes solo tú. Con él activado, un pequeño proceso espera en segundo plano y solo abre tu micro mientras algún programa lo está usando. Nexora Deck no graba tu voz ni la envía a ningún sitio.
@@ -116,7 +116,7 @@ Si cierras el panel mientras descarga una actualización, la termina en segundo 
 
 ### Juegos y anticheat
 
-Nexora Deck está pensado para no acercarse a tus juegos. No lee ni toca la memoria de otros programas, no inyecta nada, no simula pulsaciones, no registra el teclado, no dibuja encima de los juegos ni pide permisos de administrador. De serie, el panel no se abre sobre juegos a pantalla completa.
+Nexora Deck está pensado para no acercarse a tus juegos. No lee ni toca la memoria de otros programas, no inyecta nada, no simula pulsaciones, no registra el teclado, no dibuja encima de los juegos ni pide permisos de administrador (solo los pide el instalador de VB-CABLE, si decides instalarlo). De serie, el panel no se abre sobre juegos a pantalla completa.
 
 Ningún programa puede garantizar cómo se comportará cada anticheat, pero no usa ninguna de las técnicas que buscan.
 
@@ -126,7 +126,7 @@ Puede salir «Windows protegió su PC», porque el programa no lleva un certific
 
 ### Qué datos envía
 
-No hay cuentas ni estadísticas. Se conecta a internet para mirar si hay una versión nueva (GitHub) y, al añadir una web, para descargar su icono.
+No hay cuentas ni estadísticas. Se conecta a internet para mirar si hay una versión nueva (GitHub) y, al añadir una web, para descargar su icono. Si le pides que instale VB-CABLE, también lo descarga de vb-audio.com.
 
 ### Quitarlo
 
