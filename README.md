@@ -6,12 +6,13 @@
 
 A key deck for your PC. Press a shortcut, hit a key, and your app, website or terminal opens. A tiny native app written in Rust that closes as soon as you use it.
 
-**[Download nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (under 1 MB, for 64-bit Windows 10 and 11)
+**[Download nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (1.1 MB, for 64-bit Windows 10 and 11)
 
 ![Nexora Deck in the Color style](deck.png)
 
 - **Open anything:** apps, websites in your default browser, folders, files and terminal commands.
 - **Mute your mic with one key,** even without opening the deck if you give that key its own shortcut.
+- **Soundboard through your mic:** add your own sounds (MP3, WAV, OGG, even videos) and play them on Discord and in games along with your voice. Give each one a shortcut and it works with the deck closed. [How to set it up](#sounds-through-your-mic).
 - **Sound:** mute it or switch between speakers and headphones.
 - **Logos included:** almost 200 well-known apps and sites get their logo and color automatically.
 - **No duplicates:** if the app is already open, it comes to the front.
@@ -23,15 +24,26 @@ A key deck for your PC. Press a shortcut, hit a key, and your app, website or te
 
 ![Nexora Deck in the Glass style](glass.png)
 
+### Sounds through your mic
+
+Windows only lets sounds into your mic through a virtual one, so you need [VB-CABLE](https://vb-audio.com/Cable/), free and made by VB-Audio. You install it once:
+
+1. Download it, extract the whole ZIP, run `VBCABLE_Setup_x64` as administrator, press **Install Driver** and restart.
+2. In Nexora Deck, go to **Settings > Play through your mic** and turn it on. Your voice keeps going through your usual mic.
+3. On Discord, choose **Default** or **CABLE Output** as input device and turn off noise suppression and echo cancellation. Otherwise Discord removes the sounds.
+
+Without VB-CABLE, sounds play only for you. With it on, a small process waits in the background and only opens your mic while an app is using it. Your voice is never recorded or sent anywhere by Nexora Deck.
+
 ### Light on resources
 
 | | |
 |---|---|
 | **Closed** | About 2 MB of RAM and 0% CPU: a tiny windowless process that only waits for your shortcuts. You can turn it off in Settings and let Windows handle them |
+| **Sounds through your mic, if turned on** | Another small process: about 2 MB of its own memory, 0.1% of one core while waiting and 0.5% during a call |
 | **Open and idle** | 31 MB of RAM (14 MB of its own) and 0% CPU |
 | **While animating** | Up to about 3% of the processor, with the mouse constantly moving across the keys |
 | **Opening it** | About 0.06 seconds |
-| **Size** | Under 1 MB |
+| **Size** | 1.1 MB |
 
 Measured on a Ryzen 5 5600X with version 0.2.0 and 15 keys on screen. Your numbers may vary slightly.
 
@@ -63,10 +75,11 @@ The logos belong to their owners. Most come from [Simple Icons](https://simpleic
 
 Un panel de teclas para tu PC. Pulsas un atajo, tocas una tecla y se abre tu programa, web o terminal. Es un programa diminuto hecho en Rust que se cierra en cuanto lo usas.
 
-**[Descargar nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (menos de 1 MB, para Windows 10 y 11 de 64 bits)
+**[Descargar nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (1,1 MB, para Windows 10 y 11 de 64 bits)
 
 - **Abre lo que quieras:** programas, webs en tu navegador predeterminado, carpetas, archivos y comandos de terminal.
 - **Silencia el micro con una tecla,** incluso sin abrir el panel si le pones un atajo propio.
+- **Sonidos por el micro:** añade los tuyos (MP3, WAV, OGG y hasta vídeos) y que se oigan en Discord y en los juegos junto a tu voz. Con un atajo propio funcionan con el panel cerrado. [Cómo activarlo](#sonidos-por-el-micro).
 - **Sonido:** siléncialo o cambia entre altavoces y cascos.
 - **Logos incluidos:** casi 200 programas y webs conocidos salen solos con su logo y su color.
 - **Sin duplicados:** si el programa ya está abierto, lo trae al frente.
@@ -76,15 +89,26 @@ Un panel de teclas para tu PC. Pulsas un atajo, tocas una tecla y se abre tu pro
 - Dos estilos (Color y Cristal), 6, 15 o 32 teclas por página, español e inglés.
 - Se actualiza solo.
 
+### Sonidos por el micro
+
+Windows solo deja meter sonidos en el micro a través de uno virtual, así que hace falta [VB-CABLE](https://vb-audio.com/Cable/), gratuito y de la empresa VB-Audio. Se instala una vez:
+
+1. Descárgalo, descomprime todo el ZIP, ejecuta `VBCABLE_Setup_x64` como administrador, pulsa **Install Driver** y reinicia.
+2. En Nexora Deck, entra en **Ajustes > Que se oigan por el micro** y actívalo. Tu voz sigue entrando por tu micro de siempre.
+3. En Discord, elige **Default** o **CABLE Output** como dispositivo de entrada y apaga la supresión de ruido y la cancelación de eco. Si no, Discord borra los sonidos.
+
+Sin VB-CABLE, los sonidos los oyes solo tú. Con él activado, un pequeño proceso espera en segundo plano y solo abre tu micro mientras algún programa lo está usando. Nexora Deck no graba tu voz ni la envía a ningún sitio.
+
 ### Gasta muy poco
 
 | | |
 |---|---|
 | **Cerrado** | Unos 2 MB de RAM y 0 % de CPU: un proceso diminuto y sin ventana que solo espera tus atajos. Se puede quitar en Ajustes y dejárselos a Windows |
+| **Sonidos por el micro, si los activas** | Otro proceso pequeño: unos 2 MB de memoria propia, un 0,1 % de un núcleo en espera y un 0,5 % en una llamada |
 | **Abierto y quieto** | 31 MB de RAM (14 MB propios) y 0 % de CPU |
 | **Mientras se anima** | Hasta un 3 % del procesador, moviendo el ratón sin parar por las teclas |
 | **Al abrirlo** | Unos 0,06 segundos |
-| **Tamaño** | Menos de 1 MB |
+| **Tamaño** | 1,1 MB |
 
 Medido en un Ryzen 5 5600X con la versión 0.2.0 y 15 teclas a la vista. En el tuyo puede variar un poco.
 
