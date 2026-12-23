@@ -1,0 +1,111 @@
+<img src="icono.png" width="96" alt="Nexora Deck logo">
+
+# Nexora Deck
+
+**English** | [Español](#español)
+
+A key deck for your PC. Press a shortcut, hit a key, and your app, website or terminal opens. A tiny native app written in Rust that closes as soon as you use it.
+
+**[Download nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (under 1 MB, for 64-bit Windows 10 and 11)
+
+![Nexora Deck in the Color style](deck.png)
+
+- **Open anything:** apps, websites in your default browser, folders, files and terminal commands.
+- **Mute your mic with one key,** even without opening the deck if you give that key its own shortcut.
+- **Sound:** mute it or switch between speakers and headphones.
+- **Logos included:** almost 200 well-known apps and sites get their logo and color automatically.
+- **No duplicates:** if the app is already open, it comes to the front.
+- **Groups and combos:** keep several keys inside one, or open several things at once.
+- **Claude Code projects:** open each one in its folder, with the option to continue the last conversation.
+- **Keyboard friendly:** each key shows the letter that triggers it.
+- Two styles (Color and Glass), 6, 15 or 32 keys per page, English and Spanish.
+- Updates itself.
+
+![Nexora Deck in the Glass style](glass.png)
+
+### Light on resources
+
+| | |
+|---|---|
+| **Closed** | Nothing. No service, no tray icon, no startup entry. Windows itself handles the shortcut |
+| **Open and idle** | 31 MB of RAM (14 MB of its own) and 0% CPU |
+| **While animating** | Up to about 3% of the processor, with the mouse constantly moving across the keys |
+| **Opening it** | About 0.06 seconds |
+| **Size** | Under 1 MB |
+
+Measured on a Ryzen 5 5600X with version 0.2.0 and 15 keys on screen. Your numbers may vary slightly.
+
+If you close the deck while it is downloading an update, it finishes in the background (20 seconds at most) and then exits.
+
+### Games and anti-cheat
+
+Nexora Deck is designed to stay away from your games. It doesn't read or touch other programs' memory, inject anything, simulate key presses, record your keyboard, draw over games or ask for administrator rights. By default, the deck doesn't open over full-screen games.
+
+No app can guarantee how every anti-cheat will behave, but it doesn't use any of the techniques they look for.
+
+### If Windows shows a warning when installing
+
+You may see "Windows protected your PC", because the app does not have a paid certificate. Click **More info**, then **Run anyway**.
+
+### What data it sends
+
+No accounts and no statistics. It goes online to check for a new version (GitHub) and, when you add a website, to download its icon.
+
+### Uninstalling
+
+In Windows, go to **Settings > Apps > Installed apps > Nexora Deck > Uninstall**.
+
+The logos belong to their owners. Most come from [Simple Icons](https://simpleicons.org). Nexora Deck is not affiliated with those brands.
+
+---
+
+## Español
+
+Un panel de teclas para tu PC. Pulsas un atajo, tocas una tecla y se abre tu programa, web o terminal. Es un programa diminuto hecho en Rust que se cierra en cuanto lo usas.
+
+**[Descargar nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (menos de 1 MB, para Windows 10 y 11 de 64 bits)
+
+- **Abre lo que quieras:** programas, webs en tu navegador predeterminado, carpetas, archivos y comandos de terminal.
+- **Silencia el micro con una tecla,** incluso sin abrir el panel si le pones un atajo propio.
+- **Sonido:** siléncialo o cambia entre altavoces y cascos.
+- **Logos incluidos:** casi 200 programas y webs conocidos salen solos con su logo y su color.
+- **Sin duplicados:** si el programa ya está abierto, lo trae al frente.
+- **Grupos y combinaciones:** guarda varias teclas dentro de una o abre varias cosas a la vez.
+- **Proyectos de Claude Code:** abre cada uno en su carpeta, con la opción de continuar la última conversación.
+- **Pensado para el teclado:** cada tecla enseña la letra que la activa.
+- Dos estilos (Color y Cristal), 6, 15 o 32 teclas por página, español e inglés.
+- Se actualiza solo.
+
+### Gasta muy poco
+
+| | |
+|---|---|
+| **Cerrado** | Nada. Ni servicios, ni icono junto al reloj, ni arranque con Windows. Del atajo se encarga el propio Windows |
+| **Abierto y quieto** | 31 MB de RAM (14 MB propios) y 0 % de CPU |
+| **Mientras se anima** | Hasta un 3 % del procesador, moviendo el ratón sin parar por las teclas |
+| **Al abrirlo** | Unos 0,06 segundos |
+| **Tamaño** | Menos de 1 MB |
+
+Medido en un Ryzen 5 5600X con la versión 0.2.0 y 15 teclas a la vista. En el tuyo puede variar un poco.
+
+Si cierras el panel mientras descarga una actualización, la termina en segundo plano (20 segundos como mucho) y sale.
+
+### Juegos y anticheat
+
+Nexora Deck está pensado para no acercarse a tus juegos. No lee ni toca la memoria de otros programas, no inyecta nada, no simula pulsaciones, no registra el teclado, no dibuja encima de los juegos ni pide permisos de administrador. De serie, el panel no se abre sobre juegos a pantalla completa.
+
+Ningún programa puede garantizar cómo se comportará cada anticheat, pero no usa ninguna de las técnicas que buscan.
+
+### Si Windows avisa al instalar
+
+Puede salir «Windows protegió su PC», porque el programa no lleva un certificado de pago. Pulsa **Más información** y después **Ejecutar de todas formas**.
+
+### Qué datos envía
+
+No hay cuentas ni estadísticas. Se conecta a internet para mirar si hay una versión nueva (GitHub) y, al añadir una web, para descargar su icono.
+
+### Quitarlo
+
+En Windows, **Configuración > Aplicaciones > Aplicaciones instaladas > Nexora Deck > Desinstalar**.
+
+Los logos son de sus dueños. La mayoría vienen de [Simple Icons](https://simpleicons.org). Nexora Deck no tiene relación con esas marcas.
