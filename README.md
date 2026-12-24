@@ -14,6 +14,7 @@ A key deck for your PC. Press a shortcut, hit a key, and your app, website or te
 - **Mute your mic with one key,** even without opening the deck if you give that key its own shortcut.
 - **Soundboard through your mic:** pick from 90 built-in sounds (air horn, sad trombone, applause…) or add your own (MP3, WAV, OGG, even videos) and play them on Discord and in games along with your voice. Give each one a shortcut and it works with the deck closed. [How to set it up](#sounds-through-your-mic).
 - **Use it from your phone:** scan a QR code and your keys appear on your phone. Tap one and it plays or opens on your PC. No app to install and no account. [How it works](#from-your-phone).
+- **Home Assistant lights:** turn your lights and switches on and off with a key. It lights up while the light is on, and works from your phone and in games too. [How to connect it](#home-assistant).
 - **Replay that:** keep the last 30 seconds of your Discord call at hand, trim the best moment and turn it into a sound key. [How it works](#replay-that).
 - **Volume of each app:** turn down your music, your game or Discord separately, from the deck or from your phone.
 - **Type to talk:** write something and it's spoken through your mic with the voices that come with Windows. Works offline, with one-tap phrases.
@@ -49,6 +50,16 @@ Without VB-CABLE, sounds play only for you. With it on, a small process waits in
 3. Add it to your home screen from the browser menu, and it's there like any other app.
 
 Your own PC serves the page over your home network: nothing goes through the internet. Each code works once, only the phones you connect can get in (up to 4) and you can remove them at any time. A phone can press your keys, change the volume, type to talk and create sound keys. It can't create or change keys that open apps, websites or commands. The connection isn't encrypted, so use it only on networks you trust. It's off by default.
+
+### Home Assistant
+
+You need your own [Home Assistant](https://www.home-assistant.io) already running.
+
+1. In Nexora Deck, press an empty key, type **home** and choose **Home Assistant**.
+2. Press **Open my profile**. On the Security tab, at the very bottom, create a long-lived access token and copy it.
+3. Paste it in Nexora Deck, press **Connect** and choose a light from the list.
+
+It works with lights, switches, fans, scenes and scripts. The deck stays open when you press one, and it shows the change even if someone uses the wall switch, as long as Home Assistant knows about it. The token is stored encrypted on your PC and is only sent to the address you enter. If that address starts with http, as most home setups do, the connection isn't encrypted, so use it only on networks you trust.
 
 ### Replay that
 
@@ -87,7 +98,7 @@ You may see "Windows protected your PC", because the app does not have a paid ce
 
 ### What data it sends
 
-No accounts and no statistics. It goes online to check for a new version (GitHub) and, when you add a website, to download its icon. If you ask it to install VB-CABLE, it also downloads it from vb-audio.com.
+No accounts and no statistics. It goes online to check for a new version (GitHub) and, when you add a website, to download its icon. If you ask it to install VB-CABLE, it also downloads it from vb-audio.com. If you connect Home Assistant, it only talks to the address you enter.
 
 ### Uninstalling
 
@@ -107,6 +118,7 @@ Un panel de teclas para tu PC. Pulsas un atajo, tocas una tecla y se abre tu pro
 - **Silencia el micro con una tecla,** incluso sin abrir el panel si le pones un atajo propio.
 - **Sonidos por el micro:** elige entre 90 que ya vienen (bocina, trombón triste, aplausos…) o añade los tuyos (MP3, WAV, OGG y hasta vídeos) y que se oigan en Discord y en los juegos junto a tu voz. Con un atajo propio funcionan con el panel cerrado. [Cómo activarlo](#sonidos-por-el-micro).
 - **Úsalo desde el móvil:** escanea un código QR y tus teclas salen en el móvil. Tocas una y suena o se abre en tu PC. Sin instalar nada en el móvil y sin cuentas. [Cómo funciona](#desde-el-móvil).
+- **Luces de Home Assistant:** enciende y apaga tus luces y enchufes con una tecla. Se ilumina mientras la luz está encendida, y funciona también desde el móvil y dentro de los juegos. [Cómo conectarlo](#conectar-home-assistant).
 - **Repite eso:** ten a mano los últimos 30 segundos de tu llamada de Discord, recorta el mejor momento y conviértelo en una tecla de sonido. [Cómo funciona](#repite-eso).
 - **Volumen de cada programa:** baja la música, el juego o Discord por separado, desde el panel o desde el móvil.
 - **Escribe y que hable:** escribes algo y se oye por tu micro con las voces que trae Windows. Funciona sin internet y tiene frases a un toque.
@@ -140,6 +152,16 @@ Sin VB-CABLE, los sonidos los oyes solo tú. Con él activado, un pequeño proce
 3. Añádelo a la pantalla de inicio desde el menú del navegador y lo tendrás como una app más.
 
 La página la sirve tu propio PC por la red de casa: nada pasa por internet. Cada código vale una sola vez, solo entran los móviles que tú conectes (hasta 4) y puedes quitarlos cuando quieras. El móvil puede pulsar tus teclas, cambiar el volumen, escribir para que hable y crear teclas de sonido. No puede crear ni cambiar teclas que abran programas, webs o comandos. La conexión no va cifrada, así que úsalo solo en redes de confianza. Viene apagado de serie.
+
+### Conectar Home Assistant
+
+Necesitas tener ya tu propio [Home Assistant](https://www.home-assistant.io) funcionando.
+
+1. En Nexora Deck, pulsa una casilla vacía, escribe **home** y elige **Home Assistant**.
+2. Pulsa **Abrir mi perfil**. En la pestaña Seguridad, abajo del todo, crea un token de acceso de larga duración y cópialo.
+3. Pégalo en Nexora Deck, pulsa **Conectar** y elige una luz de la lista.
+
+Funciona con luces, enchufes, ventiladores, escenas y guiones. El panel sigue abierto al pulsar, y enseña el cambio aunque alguien use el interruptor de la pared, siempre que Home Assistant se entere. La clave se guarda cifrada en tu PC y solo se envía a la dirección que pongas. Si esa dirección empieza por http, como en casi todas las casas, la conexión no va cifrada: úsalo solo en redes de confianza.
 
 ### Repite eso
 
@@ -178,7 +200,7 @@ Puede salir «Windows protegió su PC», porque el programa no lleva un certific
 
 ### Qué datos envía
 
-No hay cuentas ni estadísticas. Se conecta a internet para mirar si hay una versión nueva (GitHub) y, al añadir una web, para descargar su icono. Si le pides que instale VB-CABLE, también lo descarga de vb-audio.com.
+No hay cuentas ni estadísticas. Se conecta a internet para mirar si hay una versión nueva (GitHub) y, al añadir una web, para descargar su icono. Si le pides que instale VB-CABLE, también lo descarga de vb-audio.com. Si conectas Home Assistant, habla solo con la dirección que tú pongas.
 
 ### Quitarlo
 
