@@ -6,13 +6,13 @@
 
 A key deck for your PC. Press a shortcut, hit a key, and your app, website or terminal opens. A tiny native app written in Rust that closes as soon as you use it.
 
-**[Download nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (1.1 MB, for 64-bit Windows 10 and 11)
+**[Download nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (2.7 MB, for 64-bit Windows 10 and 11)
 
 ![Nexora Deck in the Color style](deck.png)
 
 - **Open anything:** apps, websites in your default browser, folders, files and terminal commands.
 - **Mute your mic with one key,** even without opening the deck if you give that key its own shortcut.
-- **Soundboard through your mic:** add your own sounds (MP3, WAV, OGG, even videos) and play them on Discord and in games along with your voice. Give each one a shortcut and it works with the deck closed. [How to set it up](#sounds-through-your-mic).
+- **Soundboard through your mic:** pick from 90 built-in sounds (air horn, sad trombone, applause…) or add your own (MP3, WAV, OGG, even videos) and play them on Discord and in games along with your voice. Give each one a shortcut and it works with the deck closed. [How to set it up](#sounds-through-your-mic).
 - **Sound:** mute it or switch between speakers and headphones.
 - **Logos included:** almost 200 well-known apps and sites get their logo and color automatically.
 - **No duplicates:** if the app is already open, it comes to the front.
@@ -30,7 +30,7 @@ Windows only lets sounds into your mic through a virtual one, so you need [VB-CA
 
 1. In Nexora Deck, go to **Settings > Play through your mic** and press **Install VB-CABLE**. It is downloaded from the official website and its signature is checked before opening it.
 2. Allow it when Windows asks, press **Install Driver** and restart your PC. It turns itself on when you're back, and your voice keeps going through your usual mic.
-3. On Discord, choose **Default** or **CABLE Output** as input device and turn off noise suppression and echo cancellation. Otherwise Discord removes the sounds.
+3. On Discord, choose **Default** or **CABLE Output** as input device and turn off noise suppression, echo cancellation and automatic input sensitivity, with the sensitivity bar at the minimum. Otherwise Discord removes the sounds or only lets them through while you talk.
 
 Without VB-CABLE, sounds play only for you. With it on, a small process waits in the background and only opens your mic while an app is using it. Your voice is never recorded or sent anywhere by Nexora Deck.
 
@@ -43,7 +43,7 @@ Without VB-CABLE, sounds play only for you. With it on, a small process waits in
 | **Open and idle** | 31 MB of RAM (14 MB of its own) and 0% CPU |
 | **While animating** | Up to about 3% of the processor, with the mouse constantly moving across the keys |
 | **Opening it** | About 0.06 seconds |
-| **Size** | 1.1 MB |
+| **Size** | 2.7 MB |
 
 Measured on a Ryzen 5 5600X with version 0.2.0 and 15 keys on screen. Your numbers may vary slightly.
 
@@ -67,7 +67,7 @@ No accounts and no statistics. It goes online to check for a new version (GitHub
 
 In Windows, go to **Settings > Apps > Installed apps > Nexora Deck > Uninstall**.
 
-The logos belong to their owners. Most come from [Simple Icons](https://simpleicons.org). Nexora Deck is not affiliated with those brands.
+The logos belong to their owners. Most come from [Simple Icons](https://simpleicons.org). Nexora Deck is not affiliated with those brands. The built-in sounds come from [Freesound](https://freesound.org) and are in the public domain (CC0).
 
 ---
 
@@ -75,11 +75,11 @@ The logos belong to their owners. Most come from [Simple Icons](https://simpleic
 
 Un panel de teclas para tu PC. Pulsas un atajo, tocas una tecla y se abre tu programa, web o terminal. Es un programa diminuto hecho en Rust que se cierra en cuanto lo usas.
 
-**[Descargar nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (1,1 MB, para Windows 10 y 11 de 64 bits)
+**[Descargar nexora-deck-setup.exe](https://github.com/JaviM01/nexora-deck/releases/latest/download/nexora-deck-setup.exe)** (2,7 MB, para Windows 10 y 11 de 64 bits)
 
 - **Abre lo que quieras:** programas, webs en tu navegador predeterminado, carpetas, archivos y comandos de terminal.
 - **Silencia el micro con una tecla,** incluso sin abrir el panel si le pones un atajo propio.
-- **Sonidos por el micro:** añade los tuyos (MP3, WAV, OGG y hasta vídeos) y que se oigan en Discord y en los juegos junto a tu voz. Con un atajo propio funcionan con el panel cerrado. [Cómo activarlo](#sonidos-por-el-micro).
+- **Sonidos por el micro:** elige entre 90 que ya vienen (bocina, trombón triste, aplausos…) o añade los tuyos (MP3, WAV, OGG y hasta vídeos) y que se oigan en Discord y en los juegos junto a tu voz. Con un atajo propio funcionan con el panel cerrado. [Cómo activarlo](#sonidos-por-el-micro).
 - **Sonido:** siléncialo o cambia entre altavoces y cascos.
 - **Logos incluidos:** casi 200 programas y webs conocidos salen solos con su logo y su color.
 - **Sin duplicados:** si el programa ya está abierto, lo trae al frente.
@@ -95,7 +95,7 @@ Windows solo deja meter sonidos en el micro a través de uno virtual, así que h
 
 1. En Nexora Deck, entra en **Ajustes > Que se oigan por el micro** y pulsa **Instalar VB-CABLE**. Se descarga de la web oficial y se comprueba su firma antes de abrirlo.
 2. Dale permiso cuando Windows lo pida, pulsa **Install Driver** y reinicia el PC. Al volver se activa solo, y tu voz sigue entrando por tu micro de siempre.
-3. En Discord, elige **Default** o **CABLE Output** como dispositivo de entrada y apaga la supresión de ruido y la cancelación de eco. Si no, Discord borra los sonidos.
+3. En Discord, elige **Default** o **CABLE Output** como dispositivo de entrada y apaga la supresión de ruido, la cancelación de eco y la sensibilidad de entrada automática, con la barra al mínimo. Si no, Discord borra los sonidos o solo los deja pasar mientras hablas.
 
 Sin VB-CABLE, los sonidos los oyes solo tú. Con él activado, un pequeño proceso espera en segundo plano y solo abre tu micro mientras algún programa lo está usando. Nexora Deck no graba tu voz ni la envía a ningún sitio.
 
@@ -108,7 +108,7 @@ Sin VB-CABLE, los sonidos los oyes solo tú. Con él activado, un pequeño proce
 | **Abierto y quieto** | 31 MB de RAM (14 MB propios) y 0 % de CPU |
 | **Mientras se anima** | Hasta un 3 % del procesador, moviendo el ratón sin parar por las teclas |
 | **Al abrirlo** | Unos 0,06 segundos |
-| **Tamaño** | 1,1 MB |
+| **Tamaño** | 2,7 MB |
 
 Medido en un Ryzen 5 5600X con la versión 0.2.0 y 15 teclas a la vista. En el tuyo puede variar un poco.
 
@@ -132,4 +132,4 @@ No hay cuentas ni estadísticas. Se conecta a internet para mirar si hay una ver
 
 En Windows, **Configuración > Aplicaciones > Aplicaciones instaladas > Nexora Deck > Desinstalar**.
 
-Los logos son de sus dueños. La mayoría vienen de [Simple Icons](https://simpleicons.org). Nexora Deck no tiene relación con esas marcas.
+Los logos son de sus dueños. La mayoría vienen de [Simple Icons](https://simpleicons.org). Nexora Deck no tiene relación con esas marcas. Los sonidos que vienen de serie son de [Freesound](https://freesound.org) y de dominio público (CC0).
